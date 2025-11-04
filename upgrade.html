@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+
+    <body>
+        <div class="flex flex-wrap justify-center gap-4 p-4">
+
+            <div class="card card-side bg-base-100 shadow-sm">
+  <figure>
+    <img src="img/escudo.png" alt="Escudo de Batalha" />
+  </figure>
+  <div class="card-body">
+    <h2 class="card-title">Escudo de Batalha</h2>
+    <p>
+      Um robusto escudo de aço, adornado com a emblemática cruz vermelha.
+      Símbolo de fé e determinação inabalável. Oferece defesa sólida e inspira bravura em combate.
+    </p>
+    <div class="card-actions justify-end">
+      <button class="btn btn-primary" id="btn-inspecionar-escudo">upgrade</button>
+    </div>
+    <p id="mensagem-escudo" class="text-primary font-bold mt-3"></p>
+  </div>
+</div>
+
+<script>
+  
+  const botaoEscudo = document.getElementById("btn-inspecionar-escudo");
+
+  botaoEscudo.addEventListener("click", () => {
+    const mensagem = document.getElementById("mensagem-escudo");
+    mensagem.textContent = "ITEM MELHORADO | RARIDADE: COMUM  CUSTO: 300";
+  });
+</script>
+
+
+<div class="card card-side bg-base-100 shadow-sm">
+  <figure>
+    <img src="img/armadura.png" alt="Armadura" />
+  </figure>
+  <div class="card-body">
+    <h2 class="card-title">Armadura EvolutionX</h2>
+    <p>
+      Uma armadura forjada nas profundezas, coberta em Obsidiana Sombria e irradiação carmesim.
+      Sua aura intimidadora e os chifres infernais infundem terror em quem a veste e pavor em seus inimigos.
+    </p>
+    <div class="card-actions justify-end">
+      <button class="btn btn-primary" id="btn-inspecionar">upgrade</button>
+    </div>
+    <p id="mensagem-inspecionar" class="text-primary font-bold mt-3"></p>
+  </div>
+</div>
+
+<script>
+  
+  const botao = document.getElementById("btn-inspecionar");
+
+  botao.addEventListener("click", () => {
+    const mensagem = document.getElementById("mensagem-inspecionar");
+    mensagem.textContent = "ITEM MELHORADO | RARIDADE: RARA |  CUSTO: 200";
+  });
+</script>
+
+
+<div class="card card-side bg-base-100 shadow-sm">
+  <figure>
+    <img src="img/espadas.png" alt="Espadas" />
+  </figure>
+  <div class="card-body">
+    <h2 class="card-title">Espada Florestal</h2>
+    <p>Uma lâmina corrompida, forjada com essência espectral. O gume vibra com energia roxa som.</p>
+    <div class="card-actions justify-end">
+      <button class="btn btn-primary" id="btn-inspecionar-espada">upgrade</button>
+    </div>
+    <p id="mensagem-espada" class="text-primary font-bold mt-3"></p>
+  </div>
+</div>
+
+<script>
+  
+  const botaoEspada = document.getElementById("btn-inspecionar-espada");
+
+  botaoEspada.addEventListener("click", () => {
+    const mensagem = document.getElementById("mensagem-espada");
+    mensagem.textContent ="LIMITE ATINGIDO|RARIDADE: LENDÁRIA|CUSTO: 1000";
+  });
+</script>
+
+
+<div class="card card-side bg-base-100 shadow-sm">
+  <figure>
+    <img src="img/poçao.png" alt="Poção de Vida" />
+  </figure>
+  <div class="card-body">
+    <h2 class="card-title">Poção de Vida</h2>
+    <p>
+      Um líquido vermelho-vivo. Restaura uma pequena quantidade de vitalidade.
+      O cheiro é doce e lembra morangos frescos. Essencial em qualquer aventura!
+    </p>
+    <div class="card-actions justify-end">
+      <button class="btn btn-primary" id="btn-inspecionar-pocao">upgrade</button>
+    </div>
+    <p id="mensagem-pocao" class="text-primary font-bold mt-3"></p>
+  </div>
+</div>
+
+<script>
+  
+  const botaoPocao = document.getElementById("btn-inspecionar-pocao");
+
+  botaoPocao.addEventListener("click", () => {
+    const mensagem = document.getElementById("mensagem-pocao");
+    mensagem.textContent = "ITEM MELHORADO | RARIDADE: ÉPICA | CUSTO: 700";
+  });
+</script>
+
+        </div>
+    </body>
+</html>
